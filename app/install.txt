@@ -1,3 +1,16 @@
+IMPORTANT - LEGAL AGREEMENT
+By downloading, installing, or using iRacing Paint Folder Cleaner, you agree to
+the Terms of Service and Privacy Policy included in this folder:
+
+  - TERMS_OF_SERVICE.txt
+  - PRIVACY_POLICY.txt
+
+If you do not agree to these terms, do not install or use this software.
+You can also read them online at https://darkspacelabs.com/terms/ and
+https://darkspacelabs.com/privacy/
+
+--------------------------------------------------------------------------------
+
 Installation
 Download and extract the zip
 Click the download button above. Once downloaded, right-click the zip file and select Extract All. You can extract it anywhere — for example: C:\Program Files\iRacing Paint Cleaner\

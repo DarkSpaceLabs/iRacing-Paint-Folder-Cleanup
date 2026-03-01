@@ -1,0 +1,298 @@
+================================================================================
+TERMS OF SERVICE
+Dark Space Labs - iRacing Paint Folder Cleaner
+================================================================================
+Effective Date: March 1, 2026
+Last Updated:   February 28, 2026
+
+BY INSTALLING, ACTIVATING, OR USING THIS SOFTWARE, YOU AGREE TO BE BOUND BY
+THESE TERMS OF SERVICE. IF YOU DO NOT AGREE, DO NOT USE THIS SOFTWARE.
+
+See also: PRIVACY_POLICY.txt (included in this folder)
+--------------------------------------------------------------------------------
+
+1. ACCEPTANCE OF TERMS
+--------------------------------------------------------------------------------
+By purchasing, downloading, installing, activating, or using the iRacing Paint
+Folder Cleaner software ("Software"), you ("Customer," "you," or "your") agree
+to be bound by these Terms of Service ("Terms") with Dark Space Labs NoCo LLC
+("Company," "we," "us," or "our"). If you do not agree to these Terms, do not
+install or use the Software.
+
+These Terms constitute a legally binding agreement. If you are accepting on
+behalf of an organization, you represent that you have authority to bind that
+organization.
+
+
+2. LICENSE GRANT
+--------------------------------------------------------------------------------
+Subject to your compliance with these Terms and timely payment of applicable
+fees, the Company grants you a limited, non-exclusive, non-transferable,
+non-sublicensable, revocable license to:
+
+  - Install and use one (1) copy of the Software on a single personal computer
+    owned or controlled by you;
+  - Use the Software solely for your own personal, non-commercial purposes in
+    connection with the iRacing motorsport simulation platform.
+
+This license is for the Software only. No title to or ownership of the
+Software, its source code, or any intellectual property embodied therein is
+transferred to you.
+
+
+3. LICENSE RESTRICTIONS
+--------------------------------------------------------------------------------
+You may not, and may not permit any third party to:
+
+  - Copy, reproduce, distribute, or publicly display the Software;
+  - Modify, adapt, translate, reverse engineer, decompile, disassemble, or
+    create derivative works based on the Software;
+  - Sell, resell, rent, lease, lend, sublicense, or otherwise transfer the
+    Software or your license key to any third party;
+  - Remove, alter, or obscure any proprietary notices, labels, or marks on
+    the Software;
+  - Use the Software for any commercial purpose or on behalf of any third
+    party;
+  - Circumvent, disable, or tamper with any license enforcement mechanism,
+    including machine binding, license validation, or the licensing API;
+  - Use the Software in any manner that violates applicable local, state,
+    national, or international laws or regulations;
+  - Attempt to gain unauthorized access to the Company's servers, API
+    endpoints, database, or other systems.
+
+Any attempt to circumvent the licensing system constitutes a material breach
+of these Terms and will result in immediate termination of your license.
+
+
+4. LICENSE KEY AND MACHINE BINDING
+--------------------------------------------------------------------------------
+4.1 Issuance
+Upon successful payment, a unique license key will be issued to the email
+address associated with your PayPal account. This key is personal to you.
+
+4.2 Machine Binding
+The Software binds your license key to a single machine upon first activation,
+identified by a one-way cryptographic fingerprint derived from hardware
+identifiers on your computer. Once bound, your license key may only be used on
+that machine.
+
+4.3 Machine Transfers
+If you replace your computer, reinstall your operating system, or experience
+significant hardware changes that prevent license validation, you may request a
+machine binding reset by contacting Company support. The Company reserves the
+right to limit the number of machine resets per license key per calendar year.
+Abuse of the reset process may result in license termination.
+
+4.4 No Sharing
+License keys are single-user and non-transferable. Sharing, selling, or
+distributing your license key is a material breach of these Terms.
+
+
+5. SUBSCRIPTION PLANS AND BILLING
+--------------------------------------------------------------------------------
+5.1 Subscription Plans
+The Software is available under the following plans:
+  - Monthly Subscription  -- billed monthly on a recurring basis;
+  - Annual Subscription   -- billed annually on a recurring basis;
+  - Lifetime License      -- a one-time payment granting a perpetual license,
+                             subject to Section 5.7.
+
+5.2 Payment Processing
+All payments are processed by PayPal. By purchasing, you agree to PayPal's
+terms of service and privacy policy. The Company does not store or process your
+payment card details.
+
+5.3 Automatic Renewal
+Monthly and annual subscriptions renew automatically at the end of each billing
+period. You authorize PayPal to charge your payment method on a recurring basis
+until you cancel. You are responsible for ensuring your payment method remains
+valid.
+
+5.4 Price Changes
+The Company reserves the right to change subscription pricing at any time.
+Price changes will not affect your current billing period; they take effect at
+the start of the next renewal cycle. The Company will provide reasonable notice
+of price changes.
+
+5.5 Cancellation
+You may cancel your subscription at any time through your PayPal account. Upon
+cancellation, your license remains active until the end of the current paid
+billing period, after which access will be revoked. The Company does not issue
+refunds for unused portions of a billing period upon cancellation.
+
+5.6 Payment Failures
+If a scheduled payment fails, your subscription may be suspended or terminated.
+The Company is not responsible for any service interruption resulting from a
+failed payment.
+
+5.7 Lifetime License
+The Lifetime License grants a perpetual right to use the version of the
+Software that exists at the time of purchase plus all updates released during
+the lifetime of the product line. "Lifetime" refers to the commercial life of
+the product, not the lifetime of the purchaser. The Company reserves the right
+to discontinue the Software; in such case, the Lifetime License remains valid
+for as long as the Software is functional, but the Company is under no
+obligation to provide updates or support beyond that point.
+
+
+6. REFUND POLICY
+--------------------------------------------------------------------------------
+6.1 Subscription Refunds
+Subscription payments are generally non-refundable. However, the Company may,
+in its sole discretion, issue a refund for the most recent billing period if
+requested within seven (7) days of the charge and the Software was not
+functional due to a confirmed bug or server-side issue attributable to the
+Company.
+
+6.2 Lifetime License Refunds
+Refund requests for Lifetime License purchases must be submitted within
+fourteen (14) days of purchase. Refunds will not be issued after the license
+key has been activated on a machine.
+
+6.3 Chargebacks
+Initiating a chargeback or payment dispute while your license remains active
+constitutes a breach of these Terms and will result in immediate license
+termination.
+
+
+7. OFFLINE USE AND VALIDATION
+--------------------------------------------------------------------------------
+The Software validates your license over the internet. A validation check is
+performed at most once every twenty-four (24) hours. If the Software cannot
+reach the validation server, your license remains valid for a grace period of
+seven (7) calendar days from the last successful validation. After the grace
+period expires without a successful validation, the Software will restrict
+functionality until connectivity is restored and the license is verified.
+
+The Company provides no guarantee of server availability. The Company will make
+commercially reasonable efforts to maintain API availability but excludes all
+liability for service interruptions.
+
+
+8. UPDATES AND MODIFICATIONS
+--------------------------------------------------------------------------------
+The Company may release updates, patches, or new versions of the Software from
+time to time. The Company is under no obligation to provide updates. The Company
+reserves the right to modify the Software, including removing or altering
+features, at any time.
+
+
+9. THIRD-PARTY SERVICES AND DISCLAIMER OF AFFILIATION
+--------------------------------------------------------------------------------
+9.1 No Affiliation
+The Software is an independent product developed by Dark Space Labs NoCo LLC.
+It is NOT affiliated with, endorsed by, sponsored by, or in any way associated
+with iRacing.com Motorsport Simulations, LLC ("iRacing") or Trading Paints,
+LLC ("Trading Paints"). All trademarks remain the exclusive property of their
+respective owners.
+
+9.2 Third-Party Software
+The Software interacts with files created by Trading Paints. Your use of
+Trading Paints and iRacing is governed by their respective terms of service.
+The Company is not responsible for any changes to third-party software or
+services that affect the functionality of this Software.
+
+9.3 User Responsibility
+You are solely responsible for any data deleted by the Software. The Company
+strongly recommends reviewing the scan results before confirming any deletion
+operation. Deleted files are not recoverable through the Software.
+
+
+10. INTELLECTUAL PROPERTY
+--------------------------------------------------------------------------------
+All right, title, and interest in and to the Software, including all source
+code, scripts, algorithms, logos, and documentation, are and will remain the
+exclusive property of Dark Space Labs NoCo LLC and its licensors. Any feedback
+or suggestions you provide may be used by the Company without restriction or
+compensation to you.
+
+
+11. DISCLAIMER OF WARRANTIES
+--------------------------------------------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY
+KIND. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE COMPANY EXPRESSLY
+DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
+AND NON-INFRINGEMENT.
+
+THE COMPANY DOES NOT WARRANT THAT THE SOFTWARE WILL BE UNINTERRUPTED,
+ERROR-FREE, OR FREE OF VIRUSES OR OTHER HARMFUL COMPONENTS.
+
+YOU ASSUME ALL RISK FOR ANY DAMAGE TO YOUR COMPUTER, LOSS OF DATA, OR OTHER
+HARM THAT RESULTS FROM YOUR USE OF THE SOFTWARE.
+
+
+12. LIMITATION OF LIABILITY
+--------------------------------------------------------------------------------
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL DARK
+SPACE LABS NOCO LLC, ITS OWNERS, OFFICERS, EMPLOYEES, CONTRACTORS, OR AGENTS
+BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE, OR
+EXEMPLARY DAMAGES ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE
+THE SOFTWARE, INCLUDING BUT NOT LIMITED TO LOSS OF DATA, FILES, OR PAINT FILES.
+
+THE COMPANY'S TOTAL CUMULATIVE LIABILITY TO YOU FOR ANY AND ALL CLAIMS SHALL
+NOT EXCEED THE GREATER OF: (A) THE TOTAL AMOUNT YOU PAID TO THE COMPANY IN THE
+TWELVE (12) MONTHS PRECEDING THE CLAIM; OR (B) TEN U.S. DOLLARS ($10.00).
+
+
+13. INDEMNIFICATION
+--------------------------------------------------------------------------------
+You agree to indemnify, defend, and hold harmless Dark Space Labs NoCo LLC and
+its officers, employees, contractors, and agents from and against any and all
+claims, liabilities, damages, losses, costs, and expenses (including reasonable
+attorneys' fees) arising out of or relating to: (a) your use of the Software;
+(b) your violation of these Terms; or (c) your violation of any applicable law
+or regulation.
+
+
+14. TERMINATION
+--------------------------------------------------------------------------------
+The Company may terminate or suspend your license immediately and without prior
+notice if you breach any provision of these Terms. Upon termination, your right
+to use the Software immediately ceases.
+
+Sections 3, 9, 10, 11, 12, 13, 15, and 16 survive termination.
+
+
+15. GOVERNING LAW AND DISPUTE RESOLUTION
+--------------------------------------------------------------------------------
+These Terms are governed by the laws of the State of Colorado, United States,
+without regard to its conflict of laws principles. Any dispute that cannot be
+resolved informally shall be submitted to binding arbitration administered by
+the American Arbitration Association under its Consumer Arbitration Rules, with
+proceedings conducted in Larimer County, Colorado.
+
+YOU WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION LAWSUIT OR CLASS-WIDE
+ARBITRATION.
+
+
+16. MODIFICATIONS TO TERMS
+--------------------------------------------------------------------------------
+The Company reserves the right to modify these Terms at any time. Continued use
+of the Software after any modification constitutes your acceptance of the
+revised Terms.
+
+
+17. GENERAL PROVISIONS
+--------------------------------------------------------------------------------
+  - Entire Agreement: These Terms, together with the Privacy Policy, constitute
+    the entire agreement between you and the Company regarding the Software.
+  - Severability: If any provision is found to be unenforceable, the remaining
+    provisions continue in full force and effect.
+  - No Waiver: Failure to enforce any provision shall not constitute a waiver
+    of the Company's right to enforce it in the future.
+  - Assignment: You may not assign these Terms without the Company's prior
+    written consent.
+
+
+CONTACT
+--------------------------------------------------------------------------------
+Dark Space Labs
+Address:  4305 E. Harmony Road, Fort Collins, Colorado, 80528
+Phone:    970-829-8919
+E-Mail:   contact@darkspacelabs.com
+Website:  https://darkspacelabs.com
+
+================================================================================
+END OF TERMS OF SERVICE
+================================================================================
